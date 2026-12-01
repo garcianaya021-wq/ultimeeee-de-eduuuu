@@ -1324,3 +1324,53 @@ input[type="password"]::-ms-reveal,
 input[type="password"]::-ms-clear {
     display: none;
 }
+/* =====================================
+   IMAGEN DE PREVENCIÓN DE ITS
+===================================== */
+
+#view-its .image-slot.wide-slot {
+    width: 100%;
+    max-width: 950px;
+    min-height: 250px;
+    height: auto;
+    margin: 30px auto;
+    padding: 12px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #edf8f0;
+    border: 1px solid #c8e7d2;
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+#view-its .image-slot.wide-slot img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 550px;
+
+    object-fit: contain;
+    object-position: center;
+
+    border-radius: 12px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    #view-its .image-slot.wide-slot {
+        min-height: 180px;
+        margin: 20px auto;
+        padding: 8px;
+        border-radius: 14px;
+    }
+
+    #view-its .image-slot.wide-slot img {
+        max-height: 350px;
+    }
+}
