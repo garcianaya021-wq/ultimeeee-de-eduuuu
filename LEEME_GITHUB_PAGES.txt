@@ -1,0 +1,11 @@
+EDUCSEX VILLA VICTORIA PRO - PUBLICACION EN GITHUB PAGES
+
+Todos los archivos de la interfaz estan en esta misma carpeta.
+Sube index.html, styles.css, app.js, supabase-config.js y todas las imagenes
+directamente a la raiz del repositorio.
+
+IMPORTANTE:
+- GitHub Pages publica archivos estaticos; no ejecuta server.js ni Express.
+- La autenticacion y los datos dependen de Supabase y de que sus tablas y politicas
+  RLS esten configuradas correctamente.
+- No publiques nunca una clave service_role/secret.
